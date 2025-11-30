@@ -1,0 +1,121 @@
+sale_id,branch,customer,part_number,part_name,category,qty,unit_price,currency,sale_date
+1,Makassar,PT Nusantara G.E.T,GET-CE-210,Cutting Edge,GET,8,319.4,USD,2025-02-19
+2,Samarinda,PT Rimba Sawit,GET-TT-120,Tooth,GET,4,114.29,USD,2025-03-22
+3,Banjarmasin,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,6,50.35,USD,2025-04-21
+4,Balikpapan,PT Bar Mining,UC-TS-320,Track Shoe,UC,22,53.18,USD,2025-01-17
+5,Samarinda,PT Bar Mining,GET-TT-120,Tooth,GET,28,488.19,USD,2025-06-15
+6,Samarinda,CV Makmur Jaya,TY-18.00R33,Tyre 18.00R33,Tyre,23,492.45,USD,2025-01-3
+7,Samarinda,PT Rimba Sawit,TY-27.00R49,Tyre 27.00R49,Tyre,9,79.27,USD,2025-04-25
+8,Banjarmasin,PT Bar Mining,GET-CE-210,Cutting Edge,GET,9,57.18,USD,2025-02-20
+9,Balikpapan,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,29,424.94,USD,2025-03-14
+10,Balikpapan,PT Bar Mining,UC-TS-320,Track Shoe,UC,8,389.91,USD,2025-06-6
+11,Banjarmasin,CV Makmur Jaya,TY-18.00R33,Tyre 18.00R33,Tyre,22,64.09,USD,2025-02-26
+12,Banjarmasin,PT Bar Mining,GET-CE-210,Cutting Edge,GET,4,319.05,USD,2025-06-23
+13,Jakarta,PT Rimba Sawit,GET-CE-210,Cutting Edge,GET,16,386.29,USD,2025-05-24
+14,Jakarta,CV Makmur Jaya,UC-RL-450,Roller,UC,28,294.21,USD,2025-01-15
+15,Jakarta,PT Kal Coal,TY-27.00R49,Tyre 27.00R49,Tyre,7,240.53,USD,2025-01-12
+16,Samarinda,PT Kal Coal,GET-TT-120,Tooth,GET,8,378.05,USD,2025-01-27
+17,Banjarmasin,PT Bar Mining,TY-27.00R49,Tyre 27.00R49,Tyre,9,461.73,USD,2025-01-8
+18,Banjarmasin,PT Kal Coal,GET-CE-210,Cutting Edge,GET,16,216.87,USD,2025-06-24
+19,Samarinda,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,8,173.62,USD,2025-03-1
+20,Makassar,PT Nusantara G.E.T,GET-TT-120,Tooth,GET,1,374.78,USD,2025-06-7
+21,Jakarta,PT Bar Mining,GET-TT-120,Tooth,GET,10,247.7,USD,2025-03-7
+22,Balikpapan,PT Rimba Sawit,UC-TS-320,Track Shoe,UC,4,458.4,USD,2025-05-15
+23,Makassar,CV Makmur Jaya,GET-TT-120,Tooth,GET,13,84.64,USD,2025-03-19
+24,Balikpapan,PT Bar Mining,TY-18.00R33,Tyre 18.00R33,Tyre,10,413.65,USD,2025-01-21
+25,Balikpapan,CV Makmur Jaya,TY-18.00R33,Tyre 18.00R33,Tyre,12,133.96,USD,2025-06-11
+26,Balikpapan,PT Kal Coal,UC-RL-450,Roller,UC,7,458.07,USD,2025-01-25
+27,Jakarta,CV Makmur Jaya,GET-TT-120,Tooth,GET,13,437.33,USD,2025-06-8
+28,Jakarta,PT Rimba Sawit,GET-TT-120,Tooth,GET,1,103.94,USD,2025-04-24
+29,Jakarta,CV Makmur Jaya,GET-TT-120,Tooth,GET,17,79.2,USD,2025-02-20
+30,Banjarmasin,PT Nusantara G.E.T,GET-CE-210,Cutting Edge,GET,17,116.64,USD,2025-01-27
+31,Banjarmasin,PT Bar Mining,UC-TS-320,Track Shoe,UC,28,73.17,USD,2025-05-1
+32,Samarinda,PT Bar Mining,UC-TS-320,Track Shoe,UC,21,270.25,USD,2025-06-23
+33,Samarinda,PT Nusantara G.E.T,GET-CE-210,Cutting Edge,GET,17,377.7,USD,2025-05-20
+34,Samarinda,PT Kal Coal,UC-RL-450,Roller,UC,9,194.35,USD,2025-06-16
+35,Samarinda,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,28,354.9,USD,2025-03-26
+36,Samarinda,CV Makmur Jaya,GET-TT-120,Tooth,GET,7,128.46,USD,2025-01-8
+37,Jakarta,PT Nusantara G.E.T,UC-RL-450,Roller,UC,28,380.85,USD,2025-02-23
+38,Banjarmasin,PT Nusantara G.E.T,TY-18.00R33,Tyre 18.00R33,Tyre,7,346.99,USD,2025-02-16
+39,Balikpapan,CV Makmur Jaya,UC-TS-320,Track Shoe,UC,17,158.83,USD,2025-06-12
+40,Makassar,PT Nusantara G.E.T,TY-27.00R49,Tyre 27.00R49,Tyre,23,202.56,USD,2025-03-19
+41,Balikpapan,PT Kal Coal,GET-TT-120,Tooth,GET,24,432.92,USD,2025-01-8
+42,Balikpapan,PT Nusantara G.E.T,GET-CE-210,Cutting Edge,GET,16,95.66,USD,2025-03-25
+43,Banjarmasin,PT Bar Mining,TY-27.00R49,Tyre 27.00R49,Tyre,2,361.35,USD,2025-05-9
+44,Jakarta,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,1,272.25,USD,2025-04-24
+45,Jakarta,PT Kal Coal,GET-TT-120,Tooth,GET,16,92.15,USD,2025-03-22
+46,Makassar,PT Nusantara G.E.T,TY-18.00R33,Tyre 18.00R33,Tyre,22,457.74,USD,2025-03-2
+47,Jakarta,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,15,271.63,USD,2025-05-16
+48,Balikpapan,PT Nusantara G.E.T,GET-TT-120,Tooth,GET,17,69.62,USD,2025-04-14
+49,Samarinda,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,9,478.88,USD,2025-05-17
+50,Makassar,PT Nusantara G.E.T,TY-18.00R33,Tyre 18.00R33,Tyre,28,433.85,USD,2025-05-21
+51,Samarinda,PT Bar Mining,UC-TS-320,Track Shoe,UC,25,227.61,USD,2025-06-26
+52,Banjarmasin,PT Bar Mining,GET-TT-120,Tooth,GET,27,182.88,USD,2025-02-17
+53,Jakarta,PT Nusantara G.E.T,UC-TS-320,Track Shoe,UC,22,211.77,USD,2025-05-10
+54,Samarinda,PT Bar Mining,UC-RL-450,Roller,UC,25,325.18,USD,2025-04-26
+55,Balikpapan,PT Rimba Sawit,UC-TS-320,Track Shoe,UC,20,342.48,USD,2025-06-16
+56,Balikpapan,PT Nusantara G.E.T,TY-18.00R33,Tyre 18.00R33,Tyre,23,62.43,USD,2025-02-2
+57,Samarinda,PT Kal Coal,TY-18.00R33,Tyre 18.00R33,Tyre,26,294.19,USD,2025-05-22
+58,Banjarmasin,PT Kal Coal,UC-RL-450,Roller,UC,20,67.48,USD,2025-06-11
+59,Makassar,PT Kal Coal,GET-CE-210,Cutting Edge,GET,8,396.5,USD,2025-04-12
+60,Balikpapan,PT Rimba Sawit,TY-27.00R49,Tyre 27.00R49,Tyre,20,235.11,USD,2025-03-23
+61,Makassar,PT Bar Mining,GET-CE-210,Cutting Edge,GET,28,371.57,USD,2025-03-17
+62,Balikpapan,PT Bar Mining,GET-TT-120,Tooth,GET,23,162.89,USD,2025-02-21
+63,Jakarta,CV Makmur Jaya,TY-18.00R33,Tyre 18.00R33,Tyre,21,76.19,USD,2025-02-1
+64,Jakarta,PT Rimba Sawit,UC-RL-450,Roller,UC,21,337.22,USD,2025-05-7
+65,Makassar,PT Nusantara G.E.T,TY-27.00R49,Tyre 27.00R49,Tyre,12,304.72,USD,2025-03-5
+66,Jakarta,PT Rimba Sawit,TY-18.00R33,Tyre 18.00R33,Tyre,14,91.31,USD,2025-01-14
+67,Balikpapan,PT Rimba Sawit,TY-18.00R33,Tyre 18.00R33,Tyre,12,57.72,USD,2025-02-16
+68,Balikpapan,PT Kal Coal,TY-27.00R49,Tyre 27.00R49,Tyre,5,229.33,USD,2025-02-22
+69,Balikpapan,PT Bar Mining,TY-27.00R49,Tyre 27.00R49,Tyre,20,218.58,USD,2025-02-19
+70,Jakarta,PT Rimba Sawit,UC-RL-450,Roller,UC,13,123.32,USD,2025-02-17
+71,Samarinda,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,24,354.73,USD,2025-03-1
+72,Makassar,PT Nusantara G.E.T,UC-TS-320,Track Shoe,UC,11,473.66,USD,2025-03-1
+73,Banjarmasin,PT Nusantara G.E.T,UC-TS-320,Track Shoe,UC,12,173.28,USD,2025-04-14
+74,Makassar,PT Nusantara G.E.T,UC-RL-450,Roller,UC,18,357.35,USD,2025-01-26
+75,Banjarmasin,PT Bar Mining,TY-27.00R49,Tyre 27.00R49,Tyre,26,203.28,USD,2025-03-9
+76,Banjarmasin,PT Rimba Sawit,GET-CE-210,Cutting Edge,GET,18,333.02,USD,2025-05-24
+77,Jakarta,PT Rimba Sawit,GET-CE-210,Cutting Edge,GET,29,176.92,USD,2025-02-5
+78,Samarinda,PT Kal Coal,UC-TS-320,Track Shoe,UC,3,235.68,USD,2025-02-17
+79,Makassar,CV Makmur Jaya,TY-18.00R33,Tyre 18.00R33,Tyre,17,355.93,USD,2025-01-3
+80,Jakarta,PT Kal Coal,UC-TS-320,Track Shoe,UC,20,421.91,USD,2025-06-13
+81,Samarinda,PT Kal Coal,GET-TT-120,Tooth,GET,4,54.88,USD,2025-01-19
+82,Jakarta,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,14,354.55,USD,2025-04-19
+83,Makassar,PT Rimba Sawit,UC-RL-450,Roller,UC,3,321.1,USD,2025-04-27
+84,Balikpapan,PT Rimba Sawit,TY-27.00R49,Tyre 27.00R49,Tyre,23,401.58,USD,2025-05-21
+85,Banjarmasin,PT Bar Mining,UC-RL-450,Roller,UC,5,381.67,USD,2025-05-11
+86,Banjarmasin,CV Makmur Jaya,GET-TT-120,Tooth,GET,9,392.68,USD,2025-04-17
+87,Makassar,PT Bar Mining,TY-27.00R49,Tyre 27.00R49,Tyre,9,419.84,USD,2025-02-2
+88,Makassar,PT Rimba Sawit,TY-27.00R49,Tyre 27.00R49,Tyre,6,493.99,USD,2025-05-1
+89,Balikpapan,PT Kal Coal,TY-18.00R33,Tyre 18.00R33,Tyre,7,493.7,USD,2025-04-4
+90,Balikpapan,PT Nusantara G.E.T,TY-18.00R33,Tyre 18.00R33,Tyre,29,220.09,USD,2025-03-10
+91,Samarinda,PT Nusantara G.E.T,UC-RL-450,Roller,UC,13,55.11,USD,2025-04-26
+92,Balikpapan,PT Rimba Sawit,GET-CE-210,Cutting Edge,GET,9,384.9,USD,2025-03-13
+93,Jakarta,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,17,87.3,USD,2025-01-6
+94,Banjarmasin,CV Makmur Jaya,TY-27.00R49,Tyre 27.00R49,Tyre,13,486.45,USD,2025-05-15
+95,Makassar,PT Nusantara G.E.T,TY-27.00R49,Tyre 27.00R49,Tyre,28,83.21,USD,2025-03-19
+96,Jakarta,PT Bar Mining,GET-CE-210,Cutting Edge,GET,15,333.23,USD,2025-06-15
+97,Makassar,PT Nusantara G.E.T,UC-TS-320,Track Shoe,UC,16,381.7,USD,2025-03-12
+98,Balikpapan,CV Makmur Jaya,UC-RL-450,Roller,UC,21,174.82,USD,2025-04-4
+99,Banjarmasin,CV Makmur Jaya,UC-RL-450,Roller,UC,18,169.67,USD,2025-05-9
+100,Samarinda,PT Kal Coal,GET-CE-210,Cutting Edge,GET,9,189.29,USD,2025-04-13
+101,Makassar,PT Rimba Sawit,GET-CE-210,Cutting Edge,GET,14,84.29,USD,2025-06-18
+102,Makassar,PT Kal Coal,GET-TT-120,Tooth,GET,2,87.24,USD,2025-06-18
+103,Makassar,PT Rimba Sawit,GET-TT-120,Tooth,GET,23,235.06,USD,2025-06-1
+104,Jakarta,PT Nusantara G.E.T,UC-RL-450,Roller,UC,21,387.31,USD,2025-01-22
+105,Samarinda,PT Kal Coal,GET-TT-120,Tooth,GET,13,78.58,USD,2025-01-3
+106,Makassar,CV Makmur Jaya,UC-TS-320,Track Shoe,UC,17,290.46,USD,2025-05-6
+107,Makassar,PT Rimba Sawit,GET-TT-120,Tooth,GET,21,475.14,USD,2025-02-19
+108,Makassar,PT Kal Coal,UC-TS-320,Track Shoe,UC,14,163.15,USD,2025-05-13
+109,Jakarta,PT Kal Coal,GET-CE-210,Cutting Edge,GET,8,328.16,USD,2025-04-8
+110,Banjarmasin,PT Bar Mining,UC-RL-450,Roller,UC,22,397.54,USD,2025-03-18
+111,Jakarta,CV Makmur Jaya,GET-CE-210,Cutting Edge,GET,5,89.78,USD,2025-03-25
+112,Makassar,PT Rimba Sawit,UC-TS-320,Track Shoe,UC,14,366.84,USD,2025-03-7
+113,Balikpapan,PT Bar Mining,TY-18.00R33,Tyre 18.00R33,Tyre,6,323.64,USD,2025-02-15
+114,Samarinda,PT Bar Mining,GET-TT-120,Tooth,GET,20,296.35,USD,2025-01-24
+115,Banjarmasin,PT Nusantara G.E.T,GET-CE-210,Cutting Edge,GET,17,477.28,USD,2025-04-10
+116,Banjarmasin,PT Kal Coal,UC-TS-320,Track Shoe,UC,28,79.81,USD,2025-05-2
+117,Makassar,PT Bar Mining,TY-18.00R33,Tyre 18.00R33,Tyre,13,144.11,USD,2025-03-16
+118,Samarinda,PT Kal Coal,GET-TT-120,Tooth,GET,23,107.62,USD,2025-03-22
+119,Balikpapan,PT Kal Coal,GET-CE-210,Cutting Edge,GET,3,443.44,USD,2025-03-18
+120,Banjarmasin,PT Nusantara G.E.T,TY-27.00R49,Tyre 27.00R49,Tyre,19,419.81,USD,2025-02-10
